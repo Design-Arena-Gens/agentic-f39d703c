@@ -1,0 +1,19 @@
+*{box-sizing:border-box}html,body{padding:0;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#111;background:#fafafa}
+.container{max-width:1040px;margin:0 auto;padding:1rem}
+.header{border-bottom:1px solid #eaeaea;background:#fff;position:sticky;top:0;z-index:10}
+.brand{margin:0;font-size:1.25rem}
+.footer{border-top:1px solid #eaeaea;background:#fff;margin-top:3rem;padding:1rem 0;color:#666}
+
+.card{background:#fff;border:1px solid #eaeaea;border-radius:12px;padding:1rem;margin:1rem 0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:#111;color:#fff;border:none;border-radius:10px;padding:.6rem .9rem;cursor:pointer}
+.btn.secondary{background:#444}
+.btn.ghost{background:transparent;color:#111;border:1px solid #111}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.input{border:1px solid #ddd;border-radius:10px;padding:.6rem .8rem;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.thumb{width:100%;height:320px;object-fit:cover;border-radius:10px;border:1px solid #eee;background:#f4f4f4}
+.row{display:flex;gap:.75rem;flex-wrap:wrap}
+.badge{display:inline-block;background:#eef;border:1px solid #dde;color:#334;padding:.2rem .5rem;border-radius:999px;font-size:.8rem}
+.progress{height:6px;background:#eee;border-radius:999px;overflow:hidden}
+.progress > span{display:block;height:100%;background:#111;width:0}
+.small{font-size:.9rem;color:#666}
